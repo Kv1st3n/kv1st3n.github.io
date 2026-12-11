@@ -116,6 +116,7 @@ p {
 #sub-title {
     font-weight: bold;
     font-size: 18px;
+    color: rgb(205, 214, 244);
 }
 
 .academic-desc {
@@ -144,6 +145,15 @@ p {
     margin-bottom: 3px;
 }
 
+.project h2, p, ul, li {
+    color: rgb(205, 214, 244);
+}
+
+.project a {
+    color: rgb(243, 139, 168);
+}
+
 .tech-stack {
     font-family: 'Courier New', Courier, monospace;
 }
+
