@@ -120,15 +120,18 @@ p {
 
 .academic-desc {
     font-family: 'Courier New', Courier, monospace;
+    color: rgb(205, 214, 244);
 }
 
 .course-name {
     font-weight: bold;
     font-size: 16px;
+    color: rgb(205, 214, 244);
 }
 
 .academic-coursework {
     font-family: 'Courier New', Courier, monospace;
+    color: rgb(205, 214, 244);
 }
 
 /* projects */
@@ -137,7 +140,7 @@ p {
     margin: 0 auto 0.2rem auto;
     width: 100%;
     padding: 0.5rem;
-    border: 2px solid rgb(205, 214, 244);
+    border: 2px solid rgb(88, 91, 112);
     margin-bottom: 3px;
 }
 
