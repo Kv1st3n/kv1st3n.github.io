@@ -38,11 +38,10 @@ p {
 
 .about-me-text h2 {
     color: rgb(137, 180, 250);
-    margin: 0;
 }
 
 .about-me-text p {
-    color: rgb(127, 132, 156);
+    color: rgb(205, 214, 244);
     margin: 0;
 }
 
@@ -53,7 +52,7 @@ p {
 /* tech stack */
 
 .tect-label {
-    color: black;
+    color: rgb(137, 180, 250);
 }
 
 #language-grid {
@@ -63,10 +62,10 @@ p {
 }
 
 .language-box {
-    background-color: white;
+    background-color: rgb(30, 30, 40);
     height: 70px;
     width: 120px;
-    border: 2px solid black;
+    border: 2px solid rgb(88, 91, 112);
     display: flex;
     align-items: center; 
     gap: 8px;
@@ -83,7 +82,7 @@ p {
 }
 
 .language-box span {
-    color: black;
+    color: rgb(30, 30, 40);
     font-size: 14px;
     font-weight: bold;
     text-align: left;
