@@ -137,6 +137,10 @@ p {
 
 /* projects */
 
+#project-box h1 {
+    color: rgb(205, 214, 244);
+}
+
 .project {
     margin: 0 auto 0.2rem auto;
     width: 100%;
@@ -145,7 +149,7 @@ p {
     margin-bottom: 3px;
 }
 
-.project h1, h2, p, ul, li {
+.project h2, p, ul, li {
     color: rgb(205, 214, 244);
 }
 
