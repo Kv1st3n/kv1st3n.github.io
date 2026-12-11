@@ -82,7 +82,7 @@ p {
 }
 
 .language-box span {
-    color: rgb(30, 30, 40);
+    color: rgb(205, 214, 244);
     font-size: 14px;
     font-weight: bold;
     text-align: left;
@@ -95,6 +95,7 @@ p {
     gap: 10px;
     padding: 0;
     list-style: none;
+    color: rgb(205, 214, 244);
 }
 
 
