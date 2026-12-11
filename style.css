@@ -36,8 +36,13 @@ p {
     border-radius: 15%;
 }
 
-.about-me-text p {
+.about-me-text h2 {
     color: rgb(137, 180, 250);
+    margin: 0;
+}
+
+.about-me-text p {
+    color: rgb(127, 132, 156);
     margin: 0;
 }
 
