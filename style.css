@@ -144,8 +144,8 @@ p {
 .github-project {
     border-radius: 10px;
     border: 1px solid rgb(88, 91, 112);
-    margin-top: 3px;
-    margin-bottom: 3px;
+    margin-top: 5px;
+    margin-bottom: 5px;
 }
 
 .github-project h3 {
@@ -200,25 +200,5 @@ p {
     margin-bottom: 3px;
     margin-left: 5px;
     text-decoration: none;
-}
-
-.project {
-    margin: 0 auto 0.2rem auto;
-    width: 100%;
-    padding: 0.5rem;
-    border: 2px solid rgb(88, 91, 112);
-    margin-bottom: 3px;
-}
-
-.project h2, p, ul, li {
-    color: rgb(205, 214, 244);
-}
-
-.project a {
-    color: rgb(243, 139, 168);
-}
-
-.tech-stack {
-    font-family: 'Courier New', Courier, monospace;
 }
 
