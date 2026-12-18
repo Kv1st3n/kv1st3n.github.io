@@ -152,6 +152,22 @@ p {
     margin-left: 5px;
 }
 
+.github-project p {
+    color: rgb(205, 214, 244);
+    margin-left: 5px;
+}
+
+.tag-bottom span {
+    font-weight: bold;
+    border-radius: 15px;
+    background-color: transparent;
+    color: rgb(137, 180, 250);
+}
+
+.repo-link {
+    color: rgb(180, 190, 254)
+}
+
 .project {
     margin: 0 auto 0.2rem auto;
     width: 100%;
