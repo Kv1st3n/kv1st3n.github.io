@@ -165,9 +165,28 @@ p {
     margin-bottom: 5px;
     font-weight: bold;
     border-radius: 15px;
+}
+
+#cpp {
     background-color: rgb(41, 59, 88);
     color: rgb(137, 180, 250);
 }
+
+#c {
+    background-color: rgb(53, 55, 78);
+    color: rgb(180, 190, 254);
+}
+
+#css {
+    background-color: rgb(62, 54, 83);
+    color: rgb(203, 166, 247);
+}
+
+#go {
+    background-color: rgb(43, 66, 80);
+    color: rgb(137, 220, 235);
+}
+
 
 .repo-link {
     color: rgb(180, 190, 254)
