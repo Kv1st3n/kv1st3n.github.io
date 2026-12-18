@@ -153,14 +153,17 @@ p {
 }
 
 .github-project p {
+    display: flex;
+    margin-left: 5px;
     color: rgb(205, 214, 244);
     margin-left: 5px;
 }
 
 .tag-bottom span {
+    padding: 3px 10px;
     font-weight: bold;
     border-radius: 15px;
-    background-color: transparent;
+    background-color: rgb(96, 128, 178);
     color: rgb(137, 180, 250);
 }
 
