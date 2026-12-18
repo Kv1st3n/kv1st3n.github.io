@@ -161,9 +161,11 @@ p {
 
 .tag-bottom span {
     padding: 3px 10px;
+    margin-left: 5px;
+    margin-bottom: 5px;
     font-weight: bold;
     border-radius: 15px;
-    background-color: rgb(96, 128, 178);
+    background-color: rgb(41, 59, 88);
     color: rgb(137, 180, 250);
 }
 
