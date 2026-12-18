@@ -169,8 +169,7 @@ p {
 
 .tag-bottom span {
     padding: 3px 10px;
-    margin-left: 5px;
-    margin-bottom: 5px;
+    margin: 5px 5px;
     font-weight: bold;
     border-radius: 15px;
 }
@@ -202,9 +201,7 @@ p {
 
 .repo-link {
     color: rgb(180, 190, 254);
-    margin-top: 5px;
-    margin-bottom: 3px;
-    margin-left: 5px;
+    margin: 5px 5px;
     text-decoration: none;
 }
 
