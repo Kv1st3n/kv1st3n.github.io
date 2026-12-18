@@ -141,6 +141,11 @@ p {
     color: rgb(205, 214, 244);
 }
 
+.github-project {
+    border-radius: 10px;
+    border: 3px solid rgb(88, 91, 112);
+}
+
 .project {
     margin: 0 auto 0.2rem auto;
     width: 100%;
