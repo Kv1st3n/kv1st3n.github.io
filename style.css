@@ -144,6 +144,8 @@ p {
 .github-project {
     border-radius: 10px;
     border: 1px solid rgb(88, 91, 112);
+    margin-top: 3px;
+    margin-bottom: 3px;
 }
 
 .github-project h3 {
@@ -187,6 +189,10 @@ p {
     color: rgb(137, 220, 235);
 }
 
+#rust {
+    background-color: rgb(74, 60, 64);
+    color: rgb(250, 179, 135);
+}
 
 .repo-link {
     color: rgb(180, 190, 254)
