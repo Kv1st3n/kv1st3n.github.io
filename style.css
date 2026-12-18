@@ -195,7 +195,11 @@ p {
 }
 
 .repo-link {
-    color: rgb(180, 190, 254)
+    color: rgb(180, 190, 254);
+    margin-top: 2px;
+    margin-bottom: 3px;
+    margin-left: 5px;
+    text-decoration: none;
 }
 
 .project {
