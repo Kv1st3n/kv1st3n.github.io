@@ -168,8 +168,9 @@ p {
 }
 
 .tag-bottom span {
+    display: inline-block;
     padding: 3px 10px;
-    margin: 5px 5px;
+    margin: 5px;
     font-weight: bold;
     border-radius: 15px;
 }
@@ -200,6 +201,7 @@ p {
 }
 
 .repo-link {
+    display: inline-block;
     color: rgb(180, 190, 254);
     margin: 10px 5px;
     text-decoration: none;
