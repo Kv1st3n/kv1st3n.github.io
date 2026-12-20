@@ -137,13 +137,26 @@ p {
 
 /* projects */
 
+#project-box {
+    border-radius: 10px;
+}
+
 #project-box h1 {
     color: rgb(205, 214, 244);
 }
 
+.wrapper-grid {
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-auto-rows: minmax(270px, auto);
+    gap: 1rem;
+}
+
 .github-project {
+    position: relative;
     padding: 16px;
-    margin: 5px 0;
+    margin: 0;
     background-color: rgb(30, 30, 46);
     border: 1px solid rgb(69, 71, 90);
     border-radius: 10px;
@@ -152,6 +165,8 @@ p {
 .github-project:hover {
     background-color: rgb(49, 50, 68);
     border-color: rgb(180, 190, 254);
+    transition: transform 0.2s ease-in-out;
+    transform: scale(1.02);
 }
 
 .github-project h3 {
@@ -201,9 +216,15 @@ p {
 }
 
 .repo-link {
-    display: inline-block;
+    position: absolute;
+    bottom: 10px;
+    left: 15px;
     color: rgb(180, 190, 254);
     margin: 10px 5px;
     text-decoration: none;
+}
+
+.repo-link:hover {
+    color: rgb(223, 224, 230);
 }
 
