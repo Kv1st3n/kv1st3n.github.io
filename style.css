@@ -59,6 +59,10 @@ p {
 
 /* tech stack */
 
+#tech-box {
+    border-radius: 10px;
+}
+
 .tect-label {
     color: rgb(137, 180, 250);
 }
@@ -132,6 +136,30 @@ p {
     background-color: rgb(30, 30, 46);
     border: 1px solid rgb(69, 71, 90);
     border-radius: 10px;
+}
+
+.status {
+    display: flex;
+    align-items: center;
+    width: fit-content;
+    align-self: flex-start;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+#su #su-grad {
+    background-color: rgb(72, 52, 69);
+    color: rgb(243, 139, 168);
+    border: 1px solid rgba(243, 139, 168, 0.35);
+}
+
+#sh #sh-grad {
+    background-color: rgb(57, 70, 68);
+    color: rgb(166, 227, 161);
+    border: 1px solid rgba(166, 227, 161, 0.35);
 }
 
 #su,
