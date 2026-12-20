@@ -11,29 +11,30 @@ body {
     margin: 0 auto;
     padding: 20px;
 
-    background-image: 
-        /* Soft Ground Mist & Horizon Fade */
+    background-image:
+        /* Ground */
         linear-gradient(
             0deg,
-            #11111b 0%,
-            #11111b 8%,
-            rgba(17, 17, 27, 0.85) 13%,
-            rgba(24, 24, 37, 0.4) 19%,
-            transparent 28%
+            #07070c 0%,
+            #0b0b13 20%,
+            #11111b 28.5%,
+            rgba(203, 166, 247, 0.30) 29%,
+            rgba(180, 190, 254, 0.08) 29.6%,
+            transparent 30.4%
         ),
-        /* Subtle Moonlit Fog on the Horizon */
+        /* Mist */
         radial-gradient(
-            ellipse 120% 22% at 85% 100%,
-            rgba(203, 166, 247, 0.08) 0%,
-            rgba(49, 50, 68, 0.15) 45%,
+            ellipse 130% 14% at 85% 71%,
+            rgba(203, 166, 247, 0.14) 0%,
+            rgba(49, 50, 68, 0.22) 45%,
             transparent 80%
         ),
         /* Eclipse Moon */
         radial-gradient(
-            circle at 95% 10%, 
-            #11111b 55px, 
-            #f5c2e7 57px, 
-            #cba6f7 72px, 
+            circle at 95% 10%,
+            #11111b 55px,
+            #f5c2e7 57px,
+            #cba6f7 72px,
             rgba(180, 190, 254, 0.15) 145px,
             transparent 230px
         ),
