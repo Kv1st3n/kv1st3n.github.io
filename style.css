@@ -201,11 +201,25 @@ p {
     text-decoration: none;
 }
 
+#su-course:hover {
+    background-color: rgb(22, 44, 68);
+    color: rgb(116, 199, 236);
+    transition: transform 0.1s ease-in-out;
+    transform: scale(1.02);
+}
+
 #su-thesis {
     background-color: rgb(43, 66, 80);
     color: rgb(137, 220, 235); 
     border: 1px solid rgba(137, 220, 235, 0.35);
     text-decoration: none;
+}
+
+#su-thesis:hover {
+    background-color: rgb(28, 61, 81);
+    color: rgb(137, 220, 235); 
+    transition: transform 0.1s ease-in-out;
+    transform: scale(1.02);
 }
 
 #sh-course {
@@ -215,12 +229,26 @@ p {
 
 }
 
+#sh-course:hover {
+    background-color: rgb(100, 89, 75); 
+    color: rgb(252, 220, 151);
+    transition: transform 0.1s ease-in-out;
+    transform: scale(1.02);
+}
+
 #sh-thesis {
     background-color: rgb(74, 60, 64);
     color: rgb(250, 179, 135);
     border: 1px solid rgba(250, 179, 135, 0.35);
     text-decoration: none;
 
+}
+
+#sh-thesis:hover {
+    background-color: rgb(69, 50, 55);
+    color: rgb(249, 166, 115);
+    transition: transform 0.1s ease-in-out;
+    transform: scale(1.02);
 }
 
 /* projects */
