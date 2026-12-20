@@ -3,21 +3,26 @@
 }
 
 body {
-    background-color: rgb(18, 18, 24);
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+
+    min-height: 100vh;
     max-width: 800px; 
     margin: 0 auto;
     padding: 20px;
 
     background-image: 
-        url(./img/midir.svg),
-        radial-gradient(circle at 75% 25%, #11111b 55px, #fab387 60px, #f38ba8 75px, transparent 160px),
-        linear-gradient((180deg, #11111b 0%, #1e1e2e 70%));
+        url("./img/midir.svg"),
+        radial-gradient(circle at 75% 25%, #11111b 55px, #f5c2e7 60px, #cba6f7 85px, transparent 220px),
+        linear-gradient(180deg, #11111b 0%, #1e1e2e 75%);
 
-    background-position: bottom right, bottom left;
+    background-position: bottom right, center, center;
     background-repeat: no-repeat;
-    background-size: 100% auto, cover, cover;
+    
+    background-size: min(750px, 90vw) auto, cover, cover;
     background-attachment: fixed;
 }
+
 
 p {
     font-family: 'Courier New', Courier, monospace;
