@@ -7,6 +7,16 @@ body {
     max-width: 800px; 
     margin: 0 auto;
     padding: 20px;
+
+    background-image: 
+        url(./img/midir.svg),
+        radial-gradient(circle at 75% 25%, #11111b 55px, #fab387 60px, #f38ba8 75px, transparent 160px),
+        linear-gradient((180deg, #11111b 0%, #1e1e2e 70%));
+
+    background-position: bottom right, bottom left;
+    background-repeat: no-repeat;
+    background-size: 100% auto, cover, cover;
+    background-attachment: fixed;
 }
 
 p {
