@@ -34,6 +34,10 @@ p {
     border: 2px solid rgb(88, 91, 112);
 }
 
+.about-box {
+    border-radius: 10px;
+}
+
 .about-me-group {
     display: flex;
     align-items: center;
