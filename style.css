@@ -12,14 +12,17 @@ body {
     padding: 20px;
 
     background-image: 
-        url("./img/midir.svg"),
-        radial-gradient(circle at 75% 25%, #11111b 55px, #f5c2e7 60px, #cba6f7 85px, transparent 220px),
-        linear-gradient(180deg, #11111b 0%, #1e1e2e 75%);
+        radial-gradient(
+            circle at 95% 25%, 
+            #11111b 55px, 
+            #f5c2e7 56px, 
+            #cba6f7 72px, 
+            rgba(180, 190, 254, 0.15) 140px,
+            transparent 220px);
 
-    background-position: bottom right, center, center;
+    background-position: center;
     background-repeat: no-repeat;
-    
-    background-size: min(750px, 90vw) auto, cover, cover;
+    background-size: cover;
     background-attachment: fixed;
 }
 
