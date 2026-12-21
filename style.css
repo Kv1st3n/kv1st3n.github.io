@@ -3,11 +3,13 @@
 }
 
 body {
+    --ex: 90%; /* horizontal position of the eclipse and beam */
+
     background-color: #1e1e2e;
     color: #cdd6f4;
 
     min-height: 100vh;
-    max-width: 800px; 
+    max-width: 800px;
     margin: 0 auto;
     padding: 20px;
 
@@ -22,30 +24,78 @@ body {
             rgba(180, 190, 254, 0.08) 29.6%,
             transparent 30.4%
         ),
+        /* Beam impact glow where the light hits the horizon */
+        radial-gradient(
+            ellipse 130px 34px at var(--ex) 70.5%,
+            rgba(245, 194, 231, 0.45) 0%,
+            rgba(203, 166, 247, 0.18) 50%,
+            transparent 100%
+        ),
         /* Mist */
         radial-gradient(
-            ellipse 130% 14% at 85% 71%,
+            ellipse 130% 14% at var(--ex) 71%,
             rgba(203, 166, 247, 0.14) 0%,
             rgba(49, 50, 68, 0.22) 45%,
             transparent 80%
         ),
-        /* Eclipse Moon */
+        /* Eclipse: black disc, thin bright rim, wide corona */
         radial-gradient(
-            circle at 95% 10%,
-            #11111b 55px,
-            #f5c2e7 57px,
-            #cba6f7 72px,
-            rgba(180, 190, 254, 0.15) 145px,
-            transparent 230px
+            circle at var(--ex) 10%,
+            #000 54px,
+            #f5c2e7 56px,
+            #cba6f7 62px,
+            rgba(203, 166, 247, 0.45) 85px,
+            rgba(180, 190, 254, 0.18) 130px,
+            rgba(180, 190, 254, 0.06) 200px,
+            transparent 300px
         ),
-        /* Sky Gradient */
+        /* Beam core: thin bright line from the disc to the ground */
+        linear-gradient(
+            180deg,
+            transparent 0 10%,
+            #f5c2e7 10%,
+            #cba6f7 40%,
+            rgba(180, 190, 254, 0.5) 65%,
+            transparent 70%
+        ),
+        /* Beam glow: soft halo around the line, fading with distance */
+        radial-gradient(
+            ellipse 50% 60% at 50% 10%,
+            rgba(245, 194, 231, 0.30) 0%,
+            rgba(203, 166, 247, 0.12) 45%,
+            transparent 100%
+        ),
+        conic-gradient(
+            from -2.5deg at var(--ex) 250%,
+            transparent 0deg,
+            rgba(203, 166, 247, 0.22) 1.6deg,
+            rgba(245, 194, 231, 0.34) 2.5deg,
+            rgba(203, 166, 247, 0.22) 3.4deg,
+            transparent 5deg
+        ),
+        /* Sky */
         linear-gradient(180deg, #11111b 0%, #181825 55%, #1e1e2e 100%);
 
-
-    background-position: center;
     background-repeat: no-repeat;
-    background-size: cover;
     background-attachment: scroll;
+
+    background-size:
+        100% 100%,   /* ground */
+        100% 100%,   /* impact glow */
+        100% 100%,   /* mist */
+        100% 100%,   /* eclipse */
+        4px 100%,    /* beam core */
+        140px 100%,  /* beam glow */
+        100% 100%;   /* sky */
+
+    background-position:
+        center,
+        center,
+        center,
+        center,
+        calc(var(--ex) + 0.8px) 0,  /* centres the 2px core on --ex */
+        calc(var(--ex) + 56px) 0,   /* centres the 140px glow on --ex */
+        center;
 }
 
 
