@@ -1,0 +1,134 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #1e1e2e;
+    color: #cdd6f4;
+}
+
+.coursework {
+    box-sizing: border-box;
+    width: 100%;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    background-color: rgb(30, 30, 40);
+    border: 2px solid rgb(88, 91, 112);
+    border-radius: 10px;
+}
+
+.coursework h2 {
+    font-weight: bold;
+}
+
+.softsec-box,
+.forensics-box,
+.ml-box,
+.rtds-box {
+    box-sizing: border-box;
+    width: 100%;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    background-color: rgb(30, 30, 40);
+    border: 2px solid rgb(88, 91, 112);
+    border-radius: 10px;
+}
+
+#security {
+    color: rgb(166, 227, 161)
+}
+
+#ai {
+    color: rgb(137, 180, 250);
+}
+
+dl {
+    margin: 0;
+}
+
+dt {
+    font-size: 20px;
+    margin: 0;
+}
+
+dd {
+    margin: 0;
+}
+
+dd::after {
+  content: "";
+  display: block;
+}
+
+.tech-used-title {
+    margin: 15px 0 6px 0;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #a6adc8;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.tech-used {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.tech-used p {
+    margin: 0;
+    padding: 4px 12px;
+    border-radius: 8px;
+    line-height: 1.4;
+}
+
+
+#python {
+    color: rgb(137, 180, 250);
+    background-color: rgba(137, 180, 250, 0.12);
+}
+
+#pandas {
+    color: rgb(203, 166, 247);
+    background-color: rgba(203, 166, 247, 0.12);
+}
+
+#numpy {
+    color: rgb(116, 199, 236);
+    background-color: rgba(116, 199, 236, 0.12);
+}
+
+#pytorch {
+    color: rgb(235, 160, 172);
+    background-color: rgba(235, 160, 172, 0.12);
+}
+
+#sci-surv {
+    color: rgb(250, 179, 135);
+    background-color: rgba(250, 179, 135, 0.12);
+}
+
+#cpp {
+    color: rgb(180, 190, 254);
+    background-color: rgba(180, 190, 254, 0.12);
+}
+
+#git {
+    color: rgb(243, 139, 168);
+    background-color: rgba(243, 139, 168, 0.12);
+}
+
+#docker {
+    color: rgb(137, 220, 235);
+    background-color: rgba(137, 220, 235, 0.12);
+}
+
+#wireshark {
+    color: rgb(148, 226, 213);
+    background-color: rgba(148, 226, 213, 0.12);
+}
+
+#autopsy {
+    color: rgb(166, 227, 161);
+    background-color: rgba(166, 227, 161, 0.12);
+}

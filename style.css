@@ -3,6 +3,7 @@
 }
 
 body {
+    overflow: hidden;
     --ex: 90%; /* horizontal position of the eclipse and beam */
 
     background-color: #1e1e2e;
