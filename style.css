@@ -2,8 +2,17 @@
     box-sizing: border-box;
 }
 
+.hide-scrollbar {
+  overflow: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
 body {
-    overflow: hidden;
     --ex: 90%; /* horizontal position of the eclipse and beam */
 
     background-color: #1e1e2e;
